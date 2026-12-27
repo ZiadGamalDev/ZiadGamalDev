@@ -6,6 +6,12 @@
   <i>End-to-end web products: production APIs, real-time systems and React front ends for ride-hailing, e-commerce, EdTech and healthcare.</i>
 </p>
 
+<p align="center">
+  Open to remote roles and contracts
+  <br>
+  <a href="mailto:ziadgamaldev@gmail.com">Email me</a> &nbsp;|&nbsp; <a href="https://github.com/ZiadGamalDev/ZiadGamalDev/raw/main/Ziad-Gamal-Full-Stack-CV.pdf">Download CV</a> &nbsp;|&nbsp; <a href="https://ziadgamal.com">Portfolio</a>
+</p>
+
 ---
 
 ## About Me
@@ -54,7 +60,7 @@
 | [Smart Edu](https://github.com/ZiadGamalDev/smart-edu-showcase) | Practice-exam platform with PDF question import, Laravel 12, React 19, Python ([demo](https://smart-edu.ziadgamal.com)) |
 | [Mizan POS](https://github.com/ZiadGamalDev/mizan-pos-showcase) | Bilingual point-of-sale with transactional checkout, Laravel 12 + Inertia + React ([demo](https://pos.ziadgamal.com)) |
 | [Le-Souk](https://github.com/ZiadGamalDev/le-souk-showcase) | Kuwait e-commerce store, Laravel 11 + React ([demo](https://le-souk.ziadgamal.com)) |
-| [Customer Support System](https://github.com/ZiadGamalDev/customer-support-system) | Real-time support platform, Node.js, Socket.IO, React, Angular (team project) |
+| [Customer Support System](https://github.com/ZiadGamalDev/customer-support-showcase) | Real-time support platform, Node.js, Socket.IO, React, Angular (team project) |
 | [Hospital Management System](https://github.com/ZiadGamalDev/hms-showcase) | Multilingual hospital backend with 5 role-specific auth guards, Laravel + Livewire |
 | [Shakhsni API](https://github.com/ZiadGamalDev/shakhsni-api) | Laravel API for a team healthcare project with a separate ML symptom checker, graduation project (A+) |
 | [OK-PIN](https://github.com/ZiadGamalDev/ok-pin-showcase) | Voucher and top-up marketplace with KYC wallet and automated code delivery |
@@ -71,7 +77,7 @@
 - Email: [ziadgamaldev@gmail.com](mailto:ziadgamaldev@gmail.com)
 - WhatsApp: [message me on WhatsApp Business](https://wa.me/ZiadGamalDev?text=Hi%20Ziad%2C%20I%20found%20you%20on%20GitHub%20and%20I%27d%20like%20to%20ask%20about%3A%20)
 - LinkedIn: [ziad-gamal](https://www.linkedin.com/in/ziad-gamal/)
-- Resume: [Download CV](./Ziad-Gamal-Full-Stack-CV.pdf)
+- Resume: [Download CV](https://github.com/ZiadGamalDev/ZiadGamalDev/raw/main/Ziad-Gamal-Full-Stack-CV.pdf)
 
 ---
 
