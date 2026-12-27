@@ -77,7 +77,7 @@
 
 ## Education & Certifications
 
-- **BSc Computer Science**, Fayoum University (2020 - 2024), GPA 3.3/4.0. Graduation project: Shakhsni healthcare platform (A+)
+- **BSc Computer Science**, Fayoum University (2020 - 2024), GPA 3.3/4.0, Very Good with Honors. Graduation project: Shakhsni healthcare platform (A+)
 - **Full Stack Web Development, MEARN Track**, Information Technology Institute (ITI), 2024 - 2025
 - **Introduction to MongoDB**, MongoDB University
 - **Supervised Machine Learning: Regression and Classification**, Stanford / Coursera [Verify](https://www.coursera.org/account/accomplishments/verify/ZHJZ3SM6SX2F)
