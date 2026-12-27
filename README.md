@@ -3,7 +3,7 @@
 <p align="center">
   <b>Full-Stack Developer (Laravel & MERN)</b>
   <br>
-  <i>Backend developer building production APIs and real-time systems for ride-hailing, e-commerce, EdTech and healthcare.</i>
+  <i>End-to-end web products: production APIs, real-time systems and React front ends for ride-hailing, e-commerce, EdTech and healthcare.</i>
 </p>
 
 ---
@@ -11,7 +11,7 @@
 ## About Me
 
 - 3 years of production experience: Laravel/PHP, Node.js, MySQL, MongoDB, Redis
-- Live systems for clients in Jordan, Kuwait and Bahrain, plus freelance delivery on Mostaql since Jan 2026
+- Systems built and supported for clients in Jordan, Kuwait and Bahrain, plus freelance delivery on Mostaql since Jan 2026
 - Goal: join a product team, or take on remote contracts, where backend ownership matters
 - Based in Cairo, Egypt. Open to remote work worldwide
 
@@ -19,10 +19,10 @@
 
 ## Selected Work
 
-- **Taxi Arab**: live ride-hailing platform in Jordan, 10k+ downloads on Google Play. Batch driver invitations, Redis queues and Horizon, Pusher real-time events, double-entry ledger.
-- **Smart Edu**: exam-content extraction for an EdTech platform in Bahrain. A deterministic PyMuPDF + regex pipeline extracted 2,055 of 2,063 questions (99.61%), with an AI fallback for unparsed items.
+- **Taxi Arab**: ride-hailing platform in Jordan, 10k+ downloads on Google Play. Batch driver invitations on Redis queues, an atomic ride claim so only one driver gets each ride, Pusher real-time events and the admin dashboard.
+- **Smart Edu**: exam-content extraction for an EdTech platform in Bahrain. A deterministic PyMuPDF + regex pipeline extracted 2,055 of 2,063 questions (99.61%), with an AI fallback for unparsed items. Laravel 12, React 19 + Inertia front end, real-time question comments over Reverb.
 - **Mizan POS**: point-of-sale and inventory platform with transactional checkout, void and return, Admin/Manager/Cashier roles, 23 tables and 14 test files.
-- **Le-Souk**: multi-vendor marketplace for Kuwait with MyFatoorah v2 payments and full Arabic/English RTL.
+- **Le-Souk**: bilingual e-commerce store for Kuwait. Laravel 11 API with 170+ endpoints, MyFatoorah v2 payments verified on the server, guest-cart merging and Arabic/English RTL.
 - **Customer Support System**: ITI graduation project built by a 5-person team, 7 connected apps. I was the primary author of the core Node.js + Socket.IO API.
 
 ---
@@ -50,15 +50,15 @@
 
 | Project | What it is |
 |---|---|
-| [Taxi Arab](https://github.com/ZiadGamalDev/taxi-arab-showcase) | Live ride-hailing backend in Laravel with Redis queues and real-time dispatch ([Google Play](https://play.google.com/store/apps/details?id=net.taxiarab.user)) |
+| [Taxi Arab](https://github.com/ZiadGamalDev/taxi-arab-showcase) | Ride-hailing backend in Laravel with Redis queues and real-time dispatch ([Google Play](https://play.google.com/store/apps/details?id=net.taxiarab.user)) |
 | [Smart Edu](https://github.com/ZiadGamalDev/smart-edu-showcase) | Practice-exam platform with PDF question import, Laravel 12, React 19, Python ([demo](https://smart-edu.ziadgamal.com)) |
 | [Mizan POS](https://github.com/ZiadGamalDev/mizan-pos-showcase) | Bilingual point-of-sale with transactional checkout, Laravel 12 + Inertia + React ([demo](https://pos.ziadgamal.com)) |
-| [Le-Souk](https://github.com/ZiadGamalDev/le-souk-showcase) | Kuwait marketplace backend, Laravel 11 + React ([demo](https://le-souk.ziadgamal.com)) |
+| [Le-Souk](https://github.com/ZiadGamalDev/le-souk-showcase) | Kuwait e-commerce store, Laravel 11 + React ([demo](https://le-souk.ziadgamal.com)) |
 | [Customer Support System](https://github.com/ZiadGamalDev/customer-support-system) | Real-time support platform, Node.js, Socket.IO, React, Angular (team project) |
-| [Hospital Management System](https://github.com/ZiadGamalDev/hms-showcase) | Multilingual hospital backend with 5 auth guards, Laravel + Livewire |
-| [Shakhsni API](https://github.com/ZiadGamalDev/shakhsni-api) | Healthcare app backend with an ML symptom checker, graduation project (A+) |
-| [OK-PIN](https://github.com/ZiadGamalDev/ok-pin-showcase) | Voucher and top-up marketplace with KYC wallet and row-locked code delivery |
-| [Zai](https://github.com/ZiadGamalDev/zai-showcase) | AI chat app with streaming OpenAI responses, NestJS + Next.js |
+| [Hospital Management System](https://github.com/ZiadGamalDev/hms-showcase) | Multilingual hospital backend with 5 role-specific auth guards, Laravel + Livewire |
+| [Shakhsni API](https://github.com/ZiadGamalDev/shakhsni-api) | Laravel API for a team healthcare project with a separate ML symptom checker, graduation project (A+) |
+| [OK-PIN](https://github.com/ZiadGamalDev/ok-pin-showcase) | Voucher and top-up marketplace with KYC wallet and automated code delivery |
+| [Zai](https://github.com/ZiadGamalDev/zai-showcase) | AI chat app with OpenAI replies and saved history, NestJS + Next.js |
 | [Witness](https://github.com/ZiadGamalDev/witness-showcase) | Practice project: browser-side AES-256-GCM encrypted evidence uploads, Node.js + Next.js ([demo](https://witness.ziadgamal.com), please do not upload real evidence) |
 
 > All repositories: [github.com/ZiadGamalDev](https://github.com/ZiadGamalDev?tab=repositories)
@@ -79,8 +79,8 @@
 
 - **BSc Computer Science**, Fayoum University (2020 - 2024), GPA 3.3/4.0. Graduation project: Shakhsni healthcare platform (A+)
 - **Full Stack Web Development, MEARN Track**, Information Technology Institute (ITI), 2024 - 2025
-- **Deep Web Development (MEARN Fullstack)**, MongoDB University
+- **Introduction to MongoDB**, MongoDB University
 - **Supervised Machine Learning: Regression and Classification**, Stanford / Coursera [Verify](https://www.coursera.org/account/accomplishments/verify/ZHJZ3SM6SX2F)
 - **NSE 1 Network Security Associate**, Fortinet (issued 2022, expired Sep 2024) [Verify](https://training.fortinet.com/mod/customcert/verify_certificate.php?contextid=251439&code=gXqQg6oNYB&qrcode=1)
-- **Google IT Support Professional Certificate (3 courses: Technical Support Fundamentals, Computer Networking, Operating Systems)**, Google / Coursera
+- **Google IT Support, 3 courses completed: Technical Support Fundamentals, Computer Networking, Operating Systems**, Google / Coursera
 - **CS50x Introduction to Computer Science**, Harvard
